@@ -2,7 +2,7 @@
 
 Full-stack developer and final-year IT Engineering student at the Royal University of Phnom Penh, Cambodia.
 
-I work as a Web Developer at [ALLWEB](https://www.allweb.com.kh/), building ERP solutions with Odoo and ERPNext. Outside work, I build web apps with Next.js and TypeScript.
+I build web apps with Next.js and TypeScript.
 
 [Portfolio](https://minnphanithh.vercel.app) · [LinkedIn](https://www.linkedin.com/in/min-phanith-5a57ba33b/) · [Telegram](https://t.me/minphanith)
 

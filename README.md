@@ -8,8 +8,6 @@ I build web apps with Next.js and TypeScript.
 
 [Portfolio](https://minnphanithh.vercel.app) · [LinkedIn](https://www.linkedin.com/in/min-phanith-5a57ba33b/) · [Telegram](https://t.me/minphanith)
 
-<img src="assets/tools.svg" alt="Tools I use: TypeScript, JavaScript, Python, Java, PHP, React, Next.js, Tailwind CSS, shadcn/ui, Node.js, NestJS, Express, GraphQL, Odoo, ERPNext, PostgreSQL, Supabase, MongoDB, MySQL, Redis, Docker, AWS Lambda, Nginx, Git" width="100%">
-
-<img src="assets/commit-grid.svg" alt="My GitHub contributions over the last 12 months" width="100%">
+<img src="assets/tools.svg" alt="Tools I use. Languages: TypeScript, JavaScript, Python, Java, PHP, C/C++. Backend: Node.js, NestJS, Express.js, FastAPI, Laravel. API: REST APIs, GraphQL, JWT. Frontend: React, Next.js, Tailwind CSS, shadcn/ui, TanStack Query, Zustand, Redux, Flutter. ERP: Odoo, ERPNext. Databases: PostgreSQL, Supabase, MongoDB, MySQL, DynamoDB, Firebase, Redis, Meilisearch. Cloud and DevOps: AWS Lambda, Docker, GitLab, Nginx. Development tools: Git, GitHub, VS Code, Postman, Bruno, cURL, OpenAPI, Swagger, SonarQube, Vite, Zod." width="100%">
 
 I'm open to opportunities and collaborations. [Telegram](https://t.me/minphanith) or [LinkedIn](https://www.linkedin.com/in/min-phanith-5a57ba33b/) both work.

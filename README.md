@@ -1,22 +1,15 @@
-# Hi, I'm Min Phanith 👋
+<p align="center">
+  <img src="assets/header.svg" alt="Min Phanith, full-stack developer in Phnom Penh, Cambodia" width="100%">
+</p>
 
-Full-stack developer and final-year IT Engineering student at the Royal University of Phnom Penh, Cambodia.
+Hi, I'm Min Phanith 👋 I'm a full-stack developer and final-year IT Engineering student at the Royal University of Phnom Penh, Cambodia.
 
 I build web apps with Next.js and TypeScript.
 
 [Portfolio](https://minnphanithh.vercel.app) · [LinkedIn](https://www.linkedin.com/in/min-phanith-5a57ba33b/) · [Telegram](https://t.me/minphanith)
 
-## Tools I use
+<img src="assets/tools.svg" alt="Tools I use: TypeScript, JavaScript, Python, Java, PHP, React, Next.js, Tailwind CSS, shadcn/ui, Node.js, NestJS, Express, GraphQL, Odoo, ERPNext, PostgreSQL, Supabase, MongoDB, MySQL, Redis, Docker, AWS Lambda, Nginx, Git" width="100%">
 
-| | |
-|---|---|
-| **Languages** | TypeScript, JavaScript, Python, Java, PHP |
-| **Frontend** | React, Next.js, Tailwind CSS, shadcn/ui |
-| **Backend** | Node.js, NestJS, Express, GraphQL, REST |
-| **ERP** | Odoo, ERPNext |
-| **Data** | PostgreSQL, Supabase, MongoDB, MySQL, Redis |
-| **Cloud and DevOps** | Docker, AWS Lambda, Nginx |
-
-## Say hi
+<img src="assets/commit-grid.svg" alt="My GitHub contributions over the last 12 months" width="100%">
 
 I'm open to opportunities and collaborations. [Telegram](https://t.me/minphanith) or [LinkedIn](https://www.linkedin.com/in/min-phanith-5a57ba33b/) both work.
